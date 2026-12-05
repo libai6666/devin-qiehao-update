@@ -1,10 +1,10 @@
 {
-  "version": "2.3.3",
-  "tag": "v2.3.3",
-  "vsix": "devin-switch-2.3.3.vsix",
-  "releaseUrl": "https://github.com/libai6666/devin-qiehao-update/releases/tag/v2.3.3",
-  "downloadUrl": "https://github.com/libai6666/devin-qiehao-update/releases/download/v2.3.3/devin-switch-2.3.3.vsix",
-  "sha256": "b0abcf912b11ccb72b7b32b0a454145862404274f3ad00c8ee33cc625ea482ab",
-  "size": 19041488,
-  "publishedAt": "2026-11-25T09:20:18.493Z"
+  "version": "2.3.5",
+  "tag": "v2.3.5",
+  "vsix": "devin-switch-2.3.5.vsix",
+  "releaseUrl": "https://github.com/libai6666/devin-qiehao-update/releases/tag/v2.3.5",
+  "downloadUrl": "https://github.com/libai6666/devin-qiehao-update/releases/download/v2.3.5/devin-switch-2.3.5.vsix",
+  "sha256": "2f33283196e20e2686af021a78a6567987ec9d37d4695557de93ccd4a018a1c9",
+  "size": 18827355,
+  "publishedAt": "2026-12-05T05:25:20.868Z"
 }
