@@ -1,3 +1,8 @@
+## 更新 (v2.4.6)
+
+- 修复：Local Hands 识别官方新版独立 CLI 安装路径 `%LOCALAPPDATA%\devin\cli\bin\devin.exe`，不再要求手工补兼容硬链接
+- 修复：CLI 探测不再把 Devin Desktop 主程序误认为 devin CLI，并补齐旧版 `%LOCALAPPDATA%\devin\bin\devin.exe` 入口
+
 ## 更新 (v2.4.5)
 
 - 添加：官网原生桥接支持自动连接 Local Hands（免手动点 Approve）、本机权限模式选择，以及按账号一键完成官方 devin CLI OAuth 登录并在切号后自动复用/补登
@@ -33,4 +38,4 @@
 - 添加：插件云端自更新——推送 `v*` tag 由 GitHub Actions 自动打包正式 vsix 并发布到公开分发仓 [devin-qiehao-update](https://github.com/libai6666/devin-qiehao-update)；IDE 启动/重载窗口后自动检测新版本并提示（仅提示，手动下载），面板顶部新增「检查更新」入口，命令面板可执行 `Devin\windsurf 云端切号: 检查更新`
 - 添加：`vwdevin.updateAutoCheck` 配置项，可关闭启动自检
 
-**完整更新日志:** [v2.4.5](https://github.com/libai6666/devin-qiehao/releases/tag/v2.4.5)
+**完整更新日志:** [v2.4.6](https://github.com/libai6666/devin-qiehao/releases/tag/v2.4.6)
